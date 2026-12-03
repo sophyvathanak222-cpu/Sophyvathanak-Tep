@@ -1,0 +1,145 @@
+body{
+    margin: 0%;
+    padding: 0%;
+    background-color: white;
+}
+.card-detail{
+    width: 1200px;
+    height: 600px;
+    margin: 50px auto;
+    display: flex;
+    gap: 15px;
+}
+.card-img{
+    width: 400px;
+}
+.card-img .box-img{
+    width: 100%;
+    height: 400px;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+}
+.card-img .box-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.card-img .Control-child-box{
+    width: 100%;
+    height: 110px;
+    align-items: center;
+    display: flex;
+    gap: 10px;
+}
+.card-img .child-img{
+    width: 130px;
+    height: 100px;
+    overflow: hidden;
+    border-radius: 10px;
+    background-color: rgb(215, 214, 216);
+}
+.card-img .child-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.card-info{
+    width: 100%;
+    padding: 14px;
+}
+.brand{
+    font-size: 15px;
+    color: rgb(112, 111, 111);
+    font-style: italic;
+}
+.best-seller{
+    font-family: 'Abadi MT Condensed Light', sans-serif;
+    font-size: 10px;
+    color: rgb(114, 113, 113);
+    background-color: rgba(128, 128, 128, 0.299);
+    padding: 5px ;
+    width: 55px;
+
+}
+.name{
+    font-size: 22px;
+    font-weight: bold;
+    font-family: 'Abadi MT Condensed Light', sans-serif;
+}
+.star{
+    font-size: 13px;
+    color: rgb(159, 158, 158);
+}
+.rating{
+    font-weight: lighter;
+    font-size: 13px;
+    font-family: 'Abadi MT Condensed Light', sans-serif;
+    color: rgb(159, 158, 158);
+}
+.description{
+    font-size: 15px;
+    font-family: 'Abadi MT Condensed Light', sans-serif;
+    font-weight: normal;
+    color: rgb(159, 158, 158);
+}
+.price{
+    font-size: 15px;
+    font-family: 'Abadi MT Condensed Light', sans-serif;
+    font-weight: bold;
+    color: rgb(10, 3, 3);
+}
+.check {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 15px;
+}
+
+.check-bi {
+  color: #ff9900;
+  font-size: 15px;
+  line-height: 1;
+}
+
+.check-text {
+  color: #00a8e1;
+  font-weight: 700;
+  margin: 0;
+  margin-right: -2px;
+}
+
+.word {
+  color: #5f7186;
+  margin: 0;
+}
+.btn-card {
+  display: inline-block;
+  padding: 10px;
+  background-color: #fff;
+  color: #007bff;
+  border-radius: 4px;
+  font-size: 15px;
+  border: 1px solid #007bff;
+}
+.btn-card:hover {
+  transition: all 0.3s ease-in-out;  
+  background-color: #007bff;
+  color: #fff;
+}
+.btn-heart {
+  display: inline-block;
+  padding: 10px ;
+  background-color: #fff;
+  color: #0ef312;
+  border-radius: 4px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 15px;
+  border: 1px solid #0ef312;
+}
+.btn-heart:hover {
+  transition: all 0.3s ease-in-out;  
+  background-color: #0ef312;
+  color: #fff;
+}
