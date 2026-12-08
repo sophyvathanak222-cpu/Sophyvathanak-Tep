@@ -1,0 +1,17 @@
+body{
+    padding: 0%;
+    margin: 0%;
+}
+.main{
+    background-color: gray;
+    padding: 10px;
+    margin: auto;
+}
+.container{
+    display: grid;
+    gap: 10px;
+}
+.catd-img{
+    overflow: hidden;
+    
+}
