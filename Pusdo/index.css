@@ -1,0 +1,37 @@
+.box{
+    width: 600px;
+    margin: auto;
+    background-color: blue;
+}
+h1{
+    color: wheat;
+}
+h1::before{
+    content: "(❁´◡`❁)";
+}
+h1::after{
+    content: "(●'◡'●)";
+}
+h1:hover{
+    color: aqua;
+}
+h1::first-letter{
+    font-size: 20px;
+}
+button{
+    padding: 10px;
+    border-radius: 100%;
+    color: skyblue;
+    transition: 0.5s;
+}
+button:active{
+    background-color: blue;
+}
+button:hover{
+    transform: scale(1,1);
+}
+.box2{
+    width: 600px;
+    margin: auto;
+    background-color: aqua;
+}

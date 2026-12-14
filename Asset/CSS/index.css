@@ -1,0 +1,12 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.card-detail{
+    width: 1200px;
+    height: 600px;
+    margin:50px auto;
+    background-color: rgb(55, 136, 208);
+    display: flex;
+    gap: 15px;
+}

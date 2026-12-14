@@ -1,0 +1,22 @@
+body{
+    margin: 0%;
+    padding: 0%;
+}
+.container {
+   padding: 10px;
+   width: 450px;
+   grid-template-columns: repeat(4,1fr);
+   margin:  auto;
+   border-radius: 16px;
+}
+/* Card image */
+.card-img{
+    text-align: center;
+    padding: 10px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.card-img img{
+    object-fit: cover;
+    width: 100%;
+}
