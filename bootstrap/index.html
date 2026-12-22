@@ -1,31 +1,318 @@
 <!doctype html>
 <html lang="en">
-  <head>
+
+<head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bootstrap demo</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-  </head>
-  <body>
-    <h1 class="text-black text-center fs-1 fw-bold fst-italic bg-secondary">Hello, world!</h1>
-    <div class="container p-4 bg-secondary">
+    <title>Product Cards</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+    <h1 class="text-black text-center fs-1 fw-bold fst-italic bg-secondary p-3">
+        Sport Shoes.
+    </h1>
+    <!-- Silde -->
+    <!-- Carousel -->
+<div class="container-fluid p-0">
+
+    <div id="carouselExampleCaptions"
+        class="carousel slide"
+        data-bs-ride="carousel">
+
+        <!-- Indicators -->
+        <div class="carousel-indicators">
+
+            <button type="button"
+                data-bs-target="#carouselExampleCaptions"
+                data-bs-slide-to="0"
+                class="active"
+                aria-current="true"
+                aria-label="Slide 1">
+            </button>
+
+            <button type="button"
+                data-bs-target="#carouselExampleCaptions"
+                data-bs-slide-to="1"
+                aria-label="Slide 2">
+            </button>
+
+            <button type="button"
+                data-bs-target="#carouselExampleCaptions"
+                data-bs-slide-to="2"
+                aria-label="Slide 3">
+            </button>
+
+        </div>
+
+        <!-- Carousel Inner -->
+        <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+
+                <video class="w-100 object-fit-cover"
+                    style="height: 450px;"
+                    autoplay muted loop playsinline>
+
+                    <source src="/Asset/video/adizero_EVO_SL_2_Shoes_Pink_LB8801_video.webm"
+                        type="video/webm">
+
+                </video>
+
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Adizero EVO SL 2</h5>
+                    <p>Experience speed and comfort.</p>
+                </div>
+
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+
+                <video class="w-100 object-fit-cover"
+                    style="height: 450px;"
+                    autoplay muted loop playsinline>
+
+                    <source src="" type="video/mp4">
+
+                </video>
+
+                <div class="carousel-caption d-none d-md-block">
+                    <h5></h5>
+                    <p></p>
+                </div>
+
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+
+                <video class="w-100 object-fit-cover"
+                    style="height: 450px;"
+                    autoplay muted loop playsinline>
+
+                    <source src="/Asset/video/video3.webm"
+                        type="video/webm">
+
+                </video>
+
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Adidas Sport Shoes</h5>
+                    <p>Move faster. Play better.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Previous -->
+        <button class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="prev">
+
+            <span class="carousel-control-prev-icon"
+                aria-hidden="true"></span>
+
+            <span class="visually-hidden">Previous</span>
+        </button>
+
+        <!-- Next -->
+        <button class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="next">
+
+            <span class="carousel-control-next-icon"
+                aria-hidden="true"></span>
+
+            <span class="visually-hidden">Next</span>
+        </button>
+
+    </div>
+</div>
+    <div class="container p-4">
         <div class="row g-3">
-            <!-- Box1 -->
-            <div class="col col-12 col-sm-6 col-lg-3">
-            <div class="card border-1 overflow-hidden">
-                <img src="https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/336e83b5d130418caef2d1b3e8feb882_9366/Predator_Pro_Fold-Over_Tongue_Firm_Ground_Soccer_Cleats_Blue_KI2522_09_standard.jpg" alt="">
-                <div class="card-body p-3">
-                    <div class="d-flex justify-content-between">
-                        <span class="card-title fst-italic text-secondary">Adidas</span>
-                        <span>⭐⭐⭐⭐⭐ 4.9 <u>(241)</u></span>
+
+            <!-- Box 1 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card overflow-hidden h-100">
+                    <img src="https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/336e83b5d130418caef2d1b3e8feb882_9366/Predator_Pro_Fold-Over_Tongue_Firm_Ground_Soccer_Cleats_Blue_KI2522_09_standard.jpg"
+                        class="card-img-top" alt="Adidas Predator">
+                    <div class="card-body p-3">
+                        <div class="d-flex justify-content-between">
+                            <span class="card-title fst-italic text-secondary">Adidas</span>
+                            <span class="card-star text-warning fw-bold">4.9 ⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <div class="sub-title">
+                            <span class="text-body fw-bold">Predator Pro Soccer Cleats</span><br>
+                            <span class="font-monospace fst-italic">Reliable traction and comfort.</span>
+                        </div>
+                        <div class="card-price">
+                            <p class="fs-4 fw-medium text-warning">Price: $170</p>
+                        </div>
+                        <button class="mt-2 form-control btn bg-danger text-white fw-medium">Buy Now</button>
                     </div>
-                       <p class="card-name text-black fs-5">Predator Pro Fold-Over Tongue Firm Ground Soccer Cleats</p>
-                      <div class="card-price text-warning fw-bold">$250</div>
                 </div>
             </div>
+
+            <!-- Box2-->
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card overflow-hidden h-100">
+                    <img src="https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/14ae6b5c3d2444bebea15ed52279fffe_9366/adizero_EVO_SL_2_Shoes_Pink_LB8801_04_standard.jpg"
+                        class="card-img-top" alt="Adidas Predator">
+                    <div class="card-body p-3">
+                        <div class="d-flex justify-content-between">
+                            <span class="card-title fst-italic text-secondary">Adidas</span>
+                            <span class="card-star text-warning fw-bold">5.0 ⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <div class="sub-title">
+                            <span class="text-body fw-bold">adizero EVO SL 2 Shoes</span><br>
+                            <span class="font-monospace fst-italic">Running shoes with LightstrikePro.</span>
+                        </div>
+                        <div class="card-price">
+                            <p class="fs-4 fw-medium text-warning">Price: $150</p>
+                        </div>
+                        <button class="mt-2 form-control btn bg-danger text-white fw-medium">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Box 3 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card overflow-hidden h-100">
+                    <img src="https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/8fe4bbd8bb3847cfa936a55e21b45a11_9366/BELIEVE_THAT_1_Shoes_Purple_KZ6662_04_standard.jpg"
+                        class="card-img-top" alt="Adidas Predator">
+                    <div class="card-body p-3">
+                        <div class="d-flex justify-content-between">
+                            <span class="card-title fst-italic text-secondary">Adidas</span>
+                            <span class="card-star text-warning fw-bold">4.7 ⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <div class="sub-title">
+                            <span class="text-body fw-bold">BELIEVE THAT 1 Shoes</span><br>
+                            <span class="font-monospace fst-italic">Dreamstrike Basketball Sneakers.</span>
+                        </div>
+                        <div class="card-price">
+                            <p class="fs-4 fw-medium text-warning">Price: $100</p>
+                        </div>
+                        <button class="mt-2 form-control btn bg-danger text-white fw-medium">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Box 4 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card overflow-hidden h-100">
+                    <img src="https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/46f89650da5d4568808cc192bf4352cd_9366/Defiant_Speed_2_Tennis_Shoes_White_KK3047_04_standard.jpg"
+                        class="card-img-top" alt="Adidas Predator">
+                    <div class="card-body p-3">
+                        <div class="d-flex justify-content-between">
+                            <span class="card-title fst-italic text-secondary">Adidas</span>
+                            <span class="card-star text-warning fw-bold">4.5 ⭐⭐⭐⭐</span>
+                        </div>
+                        <div class="sub-title">
+                            <span class="text-body fw-bold">Defiant Speed 2 Tennis Shoes</span><br>
+                            <span class="font-monospace fst-italic">Lightstrike Tennis Shoes for Agility &
+                                Comfort.</span>
+                        </div>
+                        <div class="card-price">
+                            <p class="fs-4 fw-medium text-warning">Price: $120</p>
+                        </div>
+                        <button class="mt-2 form-control btn bg-danger text-white fw-medium">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Box 5 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card overflow-hidden h-100">
+                    <img src="https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/313e17479f964e47a8c39f8b35de8c35_9366/Anthony_Edwards_1_Low_Football_Cleat_Black_KJ6071_15_hover_standard.jpg"
+                        class="card-img-top" alt="Adidas Predator">
+                    <div class="card-body p-3">
+                        <div class="d-flex justify-content-between">
+                            <span class="card-title fst-italic text-secondary">Adidas</span>
+                            <span class="card-star text-warning fw-bold">4.6 ⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <div class="sub-title">
+                            <span class="text-body fw-bold">Anthony Edwards 1 Low Football Cleat</span><br>
+                            <span class="font-monospace fst-italic">Boost Cleats for Energy Return & Flexibility.</span>
+                        </div>
+                        <div class="card-price">
+                            <p class="fs-4 fw-medium text-warning">Price: $96</p>
+                        </div>
+                        <button class="mt-2 form-control btn bg-danger text-white fw-medium">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Box 6 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card overflow-hidden h-100">
+                    <img src="https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/5e50dabbf55640ffb80533f1fabc2322_9366/Dropset_4_Training_Shoes_Blue_HP4056_14_hover_standard.jpg"
+                        class="card-img-top" alt="Adidas Predator">
+                    <div class="card-body p-3">
+                        <div class="d-flex justify-content-between">
+                            <span class="card-title fst-italic text-secondary">Adidas</span>
+                            <span class="card-star text-warning fw-bold">4.8 ⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <div class="sub-title">
+                            <span class="text-body fw-bold">Dropset 4 Training Shoes</span><br>
+                            <span class="font-monospace fst-italic">Functional-strength sneakers for controlled
+                                stability.</span>
+                        </div>
+                        <div class="card-price">
+                            <p class="fs-4 fw-medium text-warning">Price: $145</p>
+                        </div>
+                        <button class="mt-2 form-control btn bg-danger text-white fw-medium">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Box 7 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card overflow-hidden h-100">
+                    <img src="https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/5901d4aaf62946ca815f8f4606e13caa_9366/PREDATOR_PRO_Fold-Over_Tongue_Turf_Soccer_Cleats_Black_IH7216_09_standard.jpg"
+                        class="card-img-top" alt="Adidas Predator">
+                    <div class="card-body p-3">
+                        <div class="d-flex justify-content-between">
+                            <span class="card-title fst-italic text-secondary">Adidas</span>
+                            <span class="card-star text-warning fw-bold">4.5 ⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <div class="sub-title">
+                            <span class="text-body fw-bold">PREDATOR PRO Fold-Over Tongue Turf Soccer Cleats</span><br>
+                            <span class="font-monospace fst-italic">Lightstrike Soccer for Responsive Cushioning.</span>
+                        </div>
+                        <div class="card-price">
+                            <p class="fs-4 fw-medium text-warning">Price: $160</p>
+                        </div>
+                        <button class="mt-2 form-control btn bg-danger text-white fw-medium">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Box 8 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card overflow-hidden h-100">
+                    <img src="https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/5c009314908d43e09ab1e22cd54a61c6_9366/Copa_Mundial_Firm_Ground_Cleats_Black_JP6693_09_standard.jpg"
+                        class="card-img-top" alt="Adidas Predator">
+                    <div class="card-body p-3">
+                        <div class="d-flex justify-content-between">
+                            <span class="card-title fst-italic text-secondary">Adidas</span>
+                            <span class="card-star text-warning fw-bold">4.7 ⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <div class="sub-title">
+                            <span class="text-body fw-bold">Copa Mundial Firm Ground Cleats</span><br>
+                            <span class="font-monospace fst-italic">Classic leather cleats built for assured
+                                soccer.</span>
+                        </div>
+                        <div class="card-price">
+                            <p class="fs-4 fw-medium text-warning">Price: $180</p>
+                        </div>
+                        <button class="mt-2 form-control btn bg-danger text-white fw-medium">Buy Now</button>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
-  </body>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
 </html>
