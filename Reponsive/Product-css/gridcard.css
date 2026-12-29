@@ -371,7 +371,7 @@ body {
     transform: translateX(-50%);
     z-index: 100;
 
-    width: calc(100% - 36px);
+    width: 97% ;
     max-width: 1364px;
     min-height: 65px;
 
